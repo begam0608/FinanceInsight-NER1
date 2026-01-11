@@ -111,7 +111,7 @@ Advanced model fine-tuning using CRF or transformer-based models (e.g., FinBERT)
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Shailaja-poojari/Infosys-Project.git
+
 cd Infosys-Project
 
 2. Install required libraries:
@@ -139,9 +139,8 @@ Building a lightweight user interface using Streamlit
 
 Deploying the application
 
-Author
 
-Developed by Shailaja Poojari as part of an AI internship project.
+
 
 
 ---
